@@ -5,6 +5,9 @@ often in quite abstract ways, so I find they're quite good practice at fixing er
 
 I'm posting them as I go in the hopes that it somehow peer pressures me into applying good coding practices. 
 
+I also solved all of these without looking at anybody else's solutions. Naturally, they are likely to be riddled
+with inefficiencies, so try not to go too mad looking at them.
+
 Feel free to use my solutions however you like, but they might not be all that useful outside the advent of code. 
 You never know... maybe one day the solution to a cutting edge particle physics problem will involve finding squares in a text file (see day 3).
 
